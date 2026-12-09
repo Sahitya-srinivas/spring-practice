@@ -1,4 +1,4 @@
-package spring.example.ioc;
+package spring.ioc;
 
 public interface Sim {
 	

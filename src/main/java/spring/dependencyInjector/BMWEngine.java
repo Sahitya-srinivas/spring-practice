@@ -1,4 +1,4 @@
-package spring.dependency.injector;
+package spring.dependencyInjector;
 
 public class BMWEngine implements Engine{
 	

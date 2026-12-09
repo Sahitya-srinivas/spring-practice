@@ -5,12 +5,12 @@
            http://www.springframework.org/schema/beans
            http://www.springframework.org/schema/beans/spring-beans.xsd">
            
-    <bean id="student1" class="spring.bean.factory.Student">
+    <bean id="student1" class="spring.beanFactory.Student">
         <constructor-arg name="student_name" value="Priya"/>
         <constructor-arg name="student_age" value="26"/>
     </bean>
     
-        <bean id="student2" class="spring.bean.factory.Student">
+        <bean id="student2" class="spring.beanFactory.Student">
         <property name="student_name" value="Indira"/>
         <property name="student_age" value="27"/>
     </bean>

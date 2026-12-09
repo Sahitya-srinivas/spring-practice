@@ -1,4 +1,4 @@
-package spring.bean.factory;
+package spring.beanFactory;
 
 public class Student {
 

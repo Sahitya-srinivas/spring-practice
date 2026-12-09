@@ -3,7 +3,7 @@ package com.spring;
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 
-import com.spring.config.AppConfig;
+import com.springConfig.AppConfig;
 
 
 public class Main {

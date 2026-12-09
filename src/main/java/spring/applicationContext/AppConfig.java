@@ -1,4 +1,4 @@
-package spring.application.context;
+package spring.applicationContext;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.ComponentScan;

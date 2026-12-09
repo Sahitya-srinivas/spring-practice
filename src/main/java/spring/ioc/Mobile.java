@@ -1,4 +1,4 @@
-package spring.example.ioc;
+package spring.ioc;
 
 
 import org.springframework.stereotype.Component;

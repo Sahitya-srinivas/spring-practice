@@ -1,4 +1,4 @@
-package spring.dependency.injector;
+package spring.dependencyInjector;
 
 import org.springframework.context.ApplicationContext;
 import org.springframework.context.support.ClassPathXmlApplicationContext;

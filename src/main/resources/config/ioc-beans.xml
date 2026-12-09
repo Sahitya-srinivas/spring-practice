@@ -5,6 +5,6 @@
            http://www.springframework.org/schema/beans
            http://www.springframework.org/schema/beans/spring-beans.xsd">
 
-    <bean id="sim" class="spring.example.ioc.Airtel"/>
+    <bean id="sim" class="spring.ioc.Airtel"/>
 
 </beans>

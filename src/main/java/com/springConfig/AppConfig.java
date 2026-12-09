@@ -1,12 +1,12 @@
-package com.spring.config;
+package com.springConfig;
 
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
 
-import spring.example.ioc.Airtel;
-import spring.example.ioc.Sim;
+import spring.ioc.Airtel;
+import spring.ioc.Sim;
 
 
 @Configuration
