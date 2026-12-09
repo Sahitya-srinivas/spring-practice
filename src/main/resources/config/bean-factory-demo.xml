@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+           
+    <bean id="student1" class="spring.bean.factory.Student">
+        <constructor-arg name="student_name" value="Priya"/>
+        <constructor-arg name="student_age" value="26"/>
+    </bean>
+    
+        <bean id="student2" class="spring.bean.factory.Student">
+        <property name="student_name" value="Indira"/>
+        <property name="student_age" value="27"/>
+    </bean>
+    
+</beans>

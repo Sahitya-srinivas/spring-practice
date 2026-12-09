@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="toyotaengine" class="spring.dependency.injector.ToyotaEngine" />
+
+	<bean id="bmwengine" class="spring.dependency.injector.BMWEngine" />
+
+	<bean id="fordengine" class="spring.dependency.injector.FordEngine" />
+
+	<bean id="vehicleConstructorDI" class="spring.dependency.injector.Vehicle">
+		<constructor-arg ref="toyotaengine" />
+	</bean>
+
+	<bean id="vehicleSetterDI" class="spring.dependency.injector.Vehicle">
+		<property name= "engine" ref="bmwengine"/>
+	</bean>
+
+</beans>
